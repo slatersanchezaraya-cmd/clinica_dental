@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blanqueamiento Dental en Heredia | Clínica Dental Chagüites</title>
+<meta name="description" content="Aclara tu sonrisa con blanqueamiento dental profesional en Heredia. Resultados rápidos, seguros y visibles.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond&family=DM+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="../css/styles.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+/* ── PROCESS CARDS WITH HOVER IMAGE ── */
+.proc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 48px;
+}
+
+.proc-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 3/4;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(10,45,77,0.12);
+  transition: transform 0.4s cubic-bezier(0.4,0,0.2,1), box-shadow 0.4s ease;
+}
+
+.proc-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 50px rgba(10,45,77,0.22);
+}
+
+.proc-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.4,0,0.2,1);
+}
+
+.proc-card:hover img {
+  transform: scale(1.1);
+}
+
+/* Bottom always-visible label */
+.proc-bottom {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(10,45,77,0.85) 0%, transparent 100%);
+  padding: 28px 18px 18px;
+  transition: opacity 0.35s ease;
+}
+
+.proc-bottom-num {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.55);
+  margin-bottom: 4px;
+}
+
+.proc-bottom-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* Hover overlay with full info */
+.proc-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, rgba(10,45,77,0.92) 0%, rgba(26,84,144,0.88) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 28px 22px;
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 0.38s cubic-bezier(0.4,0,0.2,1), transform 0.38s cubic-bezier(0.4,0,0.2,1);
+}
+
+.proc-card:hover .proc-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.proc-card:hover .proc-bottom {
+  opacity: 0;
+}
+
+.proc-overlay-num {
+  font-size: 42px;
+  font-weight: 700;
+  font-family: 'Cormorant Garamond', serif;
+  color: rgba(111,195,234,0.35);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.proc-overlay-label {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #6fc3ea;
+  margin-bottom: 10px;
+}
+
+.proc-overlay-title {
+  font-size: 22px;
+  font-weight: 700;
+  font-family: 'Cormorant Garamond', serif;
+  color: #fff;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.proc-overlay-desc {
+  font-size: 13px;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.6;
+}
+
+.proc-overlay-line {
+  width: 30px;
+  height: 2px;
+  background: #6fc3ea;
+  border-radius: 2px;
+  margin-bottom: 14px;
+}
+
+/* Shine animation on hover */
+.proc-card::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -60%;
+  width: 40%;
+  height: 200%;
+  background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.12) 50%, transparent 60%);
+  transform: skewX(-15deg);
+  transition: none;
+  opacity: 0;
+}
+
+.proc-card:hover::after {
+  animation: shine 0.7s ease forwards;
+}
+
+@keyframes shine {
+  0% { left: -60%; opacity: 1; }
+  100% { left: 130%; opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+<div class="container top-bar-inner">
+<div class="top-bar-contact">
+<a href="tel:+50640316440"><i class="fas fa-phone"></i> 4031-6440</a>
+<a href="mailto:info@clinicadentalchaguites.com"><i class="fas fa-envelope"></i> info@clinicadentalchaguites.com</a>
+</div>
+<div style="display:flex;align-items:center;">
+<span class="top-bar-hours"><i class="fas fa-clock"></i> Lun–Vie 9am–8pm · Sáb 9am–6pm</span>
+<div class="lang-switch">
+<button type="button" data-lang="es" class="active">ES</button>
+<button type="button" data-lang="en">EN</button>
+</div>
+</div>
+</div>
+</div>
+
+<nav class="navbar" id="navbar">
+<div class="container nav-wrapper">
+<a href="../index.html" class="logo-text">Clínica Dental <span>Chagüites</span></a>
+</div>
+</nav>
+
+<section class="page-hero">
+<div class="container page-hero-inner" data-aos="fade-up">
+<div class="breadcrumb">
+<a href="../index.html" data-i18n="breadcrumb.inicio">Inicio</a>
+<i class="fas fa-chevron-right"></i>
+<span data-i18n="bl.crumb">Blanqueamiento Dental</span>
+</div>
+<h1 data-i18n="bl.h1">Blanqueamiento Dental</h1>
+<p class="lead" data-i18n="bl.lead">Aclara tu sonrisa varios tonos de forma segura y profesional.</p>
+</div>
+</section>
+
+<section class="section">
+<div class="container specialty-intro">
+<div data-aos="fade-right">
+<h2 data-i18n="bl.que.h2">¿Qué es el blanqueamiento dental?</h2>
+<p data-i18n="bl.que.p1">Es un tratamiento estético que elimina manchas y decoloraciones del esmalte dental, devolviendo un tono más blanco y uniforme a tu sonrisa.</p>
+<p data-i18n="bl.que.p2">En Clínica Dental Chagüites utilizamos productos de alta calidad y tecnología avanzada para garantizar resultados efectivos sin dañar tus dientes.</p>
+<div class="benefits-list">
+<div class="benefit-item">
+<div class="benefit-icon"><i class="fa fa-bolt"></i></div>
+<div><h4 data-i18n="bl.b1.h4">Resultados rápidos</h4><p data-i18n="bl.b1.p">Visibles desde la primera sesión.</p></div>
+</div>
+<div class="benefit-item">
+<div class="benefit-icon"><i class="fa fa-smile"></i></div>
+<div><h4 data-i18n="bl.b2.h4">Mayor confianza</h4><p data-i18n="bl.b2.p">Mejora tu estética facial.</p></div>
+</div>
+<div class="benefit-item">
+<div class="benefit-icon"><i class="fa fa-shield"></i></div>
+<div><h4 data-i18n="bl.b3.h4">Seguro</h4><p data-i18n="bl.b3.p">Procedimiento controlado por especialistas.</p></div>
+</div>
+</div>
+</div>
+<div data-aos="fade-left">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Preparing_Teeth_Whitening_Materials_for_Dental_Treatment.jpg" class="specialty-img" alt="Blanqueamiento dental">
+</div>
+</div>
+</section>
+
+<!-- PROCESO CON IMÁGENES -->
+<section class="section bg-light">
+<div class="container">
+<div class="text-center" data-aos="fade-up">
+<span class="tag" data-i18n="bl.proc.tag">Proceso</span>
+<h2 data-i18n="bl.proc.h2">¿Cómo funciona?</h2>
+<p class="lead" data-i18n="bl.proc.lead">Un tratamiento rápido y efectivo.</p>
+</div>
+
+<div class="proc-grid" data-aos="fade-up" data-aos-delay="100">
+
+  <div class="proc-card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Dentist_Examining_Patient%E2%80%99s_Teeth_with_Dental_Mirror.jpg" alt="Evaluación dental" loading="lazy">
+    <div class="proc-overlay">
+      <div class="proc-overlay-num">01</div>
+      <div class="proc-overlay-label" data-i18n="bl.s1.label">Etapa 01</div>
+      <div class="proc-overlay-line"></div>
+      <div class="proc-overlay-title" data-i18n="bl.s1.title">Evaluación</div>
+      <div class="proc-overlay-desc" data-i18n="bl.s1.desc">Analizamos el tono actual de tus dientes y verificamos que el esmalte esté en condiciones óptimas para el tratamiento.</div>
+    </div>
+    <div class="proc-bottom">
+      <div class="proc-bottom-num" data-i18n="bl.s1.label">Etapa 01</div>
+      <div class="proc-bottom-title" data-i18n="bl.s1.title">Evaluación</div>
+    </div>
+  </div>
+
+  <div class="proc-card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Office_Teeth_Whitening.jpg" alt="Aplicación blanqueador" loading="lazy">
+    <div class="proc-overlay">
+      <div class="proc-overlay-num">02</div>
+      <div class="proc-overlay-label" data-i18n="bl.s2.label">Etapa 02</div>
+      <div class="proc-overlay-line"></div>
+      <div class="proc-overlay-title" data-i18n="bl.s2.title">Aplicación</div>
+      <div class="proc-overlay-desc" data-i18n="bl.s2.desc">Colocamos el agente blanqueador de alta concentración sobre la superficie dental, protegiendo encías y tejidos.</div>
+    </div>
+    <div class="proc-bottom">
+      <div class="proc-bottom-num" data-i18n="bl.s2.label">Etapa 02</div>
+      <div class="proc-bottom-title" data-i18n="bl.s2.title">Aplicación</div>
+    </div>
+  </div>
+
+  <div class="proc-card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Man_demonstrating_the_results_of_teeth-whitening.jpg" alt="Activación con luz" loading="lazy">
+    <div class="proc-overlay">
+      <div class="proc-overlay-num">03</div>
+      <div class="proc-overlay-label" data-i18n="bl.s3.label">Etapa 03</div>
+      <div class="proc-overlay-line"></div>
+      <div class="proc-overlay-title" data-i18n="bl.s3.title">Activación</div>
+      <div class="proc-overlay-desc" data-i18n="bl.s3.desc">Usamos luz LED especializada para potenciar el efecto del agente blanqueador y acelerar los resultados.</div>
+    </div>
+    <div class="proc-bottom">
+      <div class="proc-bottom-num" data-i18n="bl.s3.label">Etapa 03</div>
+      <div class="proc-bottom-title" data-i18n="bl.s3.title">Activación</div>
+    </div>
+  </div>
+
+  <div class="proc-card">
+    <img src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?w=500&q=85" alt="Resultado final" loading="lazy">
+    <div class="proc-overlay">
+      <div class="proc-overlay-num">04</div>
+      <div class="proc-overlay-label" data-i18n="bl.s4.label">Etapa 04</div>
+      <div class="proc-overlay-line"></div>
+      <div class="proc-overlay-title" data-i18n="bl.s4.title">Resultado</div>
+      <div class="proc-overlay-desc" data-i18n="bl.s4.desc">Sonrisa más blanca y brillante, hasta varios tonos más clara. Te explicamos cómo mantener los resultados.</div>
+    </div>
+    <div class="proc-bottom">
+      <div class="proc-bottom-num" data-i18n="bl.s4.label">Etapa 04</div>
+      <div class="proc-bottom-title" data-i18n="bl.s4.title">Resultado</div>
+    </div>
+  </div>
+
+</div>
+</div>
+</section>
+
+<section class="cta-wa">
+<div class="container cta-inner">
+<div class="cta-text" data-aos="fade-right">
+<h2 data-i18n="bl.cta.h2">Transforma tu sonrisa hoy</h2>
+<p data-i18n="bl.cta.p">Agenda tu blanqueamiento con nuestros especialistas.</p>
+</div>
+<a href="https://wa.me/50663333035" class="btn-wa" data-aos="fade-left" data-i18n="cta.btn.agendar">Agendar cita</a>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<div class="footer-bottom"><p>Clínica Dental Chagüites © 2026 — Hecho por <strong>SLEYGROWTH AI</strong> · <a href="../institucional/privacidad.html">Privacidad</a> · <a href="../institucional/terminos.html">Términos</a></p></div>
+</div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({duration:1000,once:true});</script>
+<script src="../js/i18n.js"></script>
+<script src="../js/script.js"></script>
+</body>
+</html>

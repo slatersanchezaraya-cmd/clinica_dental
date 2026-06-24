@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ortodoncia en Heredia | Clínica Dental Chagüites</title>
+<meta name="description" content="Corrige la posición de tus dientes con ortodoncia en Heredia. Brackets y alineadores para una sonrisa perfecta.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond&family=DM+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="../css/styles.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+.proc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 48px;
+}
+.proc-card {
+  position: relative; border-radius: 16px; overflow: hidden; aspect-ratio: 3/4;
+  cursor: pointer; box-shadow: 0 4px 20px rgba(10,45,77,0.12);
+  transition: transform 0.4s cubic-bezier(0.4,0,0.2,1), box-shadow 0.4s ease;
+}
+.proc-card:hover { transform: translateY(-8px) scale(1.02); box-shadow: 0 20px 50px rgba(10,45,77,0.22); }
+.proc-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s cubic-bezier(0.4,0,0.2,1); }
+.proc-card:hover img { transform: scale(1.1); }
+.proc-bottom {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(10,45,77,0.85) 0%, transparent 100%);
+  padding: 28px 18px 18px; transition: opacity 0.35s ease;
+}
+.proc-bottom-num { font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.55); margin-bottom: 4px; }
+.proc-bottom-title { font-size: 15px; font-weight: 600; color: #fff; font-family: 'Cormorant Garamond', serif; }
+.proc-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(160deg, rgba(10,45,77,0.92) 0%, rgba(26,84,144,0.88) 100%);
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+  padding: 28px 22px; opacity: 0; transform: translateY(12px);
+  transition: opacity 0.38s cubic-bezier(0.4,0,0.2,1), transform 0.38s cubic-bezier(0.4,0,0.2,1);
+}
+.proc-card:hover .proc-overlay { opacity: 1; transform: translateY(0); }
+.proc-card:hover .proc-bottom { opacity: 0; }
+.proc-overlay-num { font-size: 42px; font-weight: 700; font-family: 'Cormorant Garamond', serif; color: rgba(111,195,234,0.35); line-height: 1; margin-bottom: 8px; }
+.proc-overlay-label { font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #6fc3ea; margin-bottom: 10px; }
+.proc-overlay-title { font-size: 22px; font-weight: 700; font-family: 'Cormorant Garamond', serif; color: #fff; margin-bottom: 10px; line-height: 1.2; }
+.proc-overlay-desc { font-size: 13px; color: rgba(255,255,255,0.75); line-height: 1.6; }
+.proc-overlay-line { width: 30px; height: 2px; background: #6fc3ea; border-radius: 2px; margin-bottom: 14px; }
+.proc-card::after {
+  content: ''; position: absolute; top: -50%; left: -60%; width: 40%; height: 200%;
+  background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.12) 50%, transparent 60%);
+  transform: skewX(-15deg); opacity: 0;
+}
+.proc-card:hover::after { animation: shine 0.7s ease forwards; }
+@keyframes shine { 0%{left:-60%;opacity:1} 100%{left:130%;opacity:0} }
+
+/* Orto grid interactivo */
+.orto-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; margin-top: 48px; }
+.orto-list-side { display: flex; flex-direction: column; gap: 14px; }
+.orto-list-side .benefit-item { cursor: pointer; transition: all 0.3s ease; border: 1px solid transparent; }
+.orto-list-side .benefit-item.active { background: var(--sky-pale, #e8f6fd); border-color: rgba(58,159,213,0.3); }
+.orto-img-container { border-radius: 16px; overflow: hidden; height: 380px; box-shadow: 0 8px 32px rgba(10,45,77,0.15); }
+.orto-img-container img { width: 100%; height: 100%; object-fit: cover; transition: all 0.5s ease; }
+@media (max-width: 768px) { .orto-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+<div class="container top-bar-inner">
+<div class="top-bar-contact">
+<a href="tel:+50640316440"><i class="fas fa-phone"></i> 4031-6440</a>
+<a href="mailto:info@clinicadentalchaguites.com"><i class="fas fa-envelope"></i> info@clinicadentalchaguites.com</a>
+</div>
+<div style="display:flex;align-items:center;">
+<span class="top-bar-hours"><i class="fas fa-clock"></i> Lun–Vie 9am–8pm · Sáb 9am–6pm</span>
+<div class="lang-switch">
+<button type="button" data-lang="es" class="active">ES</button>
+<button type="button" data-lang="en">EN</button>
+</div>
+</div>
+</div>
+</div>
+
+<nav class="navbar" id="navbar">
+<div class="container nav-wrapper">
+<a href="../index.html" class="logo-text">Clínica Dental <span>Chagüites</span></a>
+</div>
+</nav>
+
+<section class="page-hero">
+<div class="container page-hero-inner" data-aos="fade-up">
+<div class="breadcrumb">
+<a href="../index.html" data-i18n="breadcrumb.inicio">Inicio</a> > <span data-i18n="or.crumb">Ortodoncia</span>
+</div>
+<h1 data-i18n="or.h1">Ortodoncia</h1>
+<p class="lead" data-i18n="or.lead">Alinea tu sonrisa y mejora tu salud bucal.</p>
+</div>
+</section>
+
+<section class="section">
+<div class="container specialty-intro">
+<div data-aos="fade-right">
+<h2 data-i18n="or.que.h2">¿Qué es la ortodoncia?</h2>
+<p data-i18n="or.que.p1">La ortodoncia es la especialidad encargada de corregir la posición de los dientes y los problemas de mordida, mejorando tanto la estética como la funcionalidad de la sonrisa.</p>
+<p data-i18n="or.que.p2">En Clínica Dental Chagüites utilizamos técnicas modernas como brackets estéticos y alineadores transparentes para lograr resultados cómodos y efectivos.</p>
+<div class="benefits-list">
+<div class="benefit-item">
+<div class="benefit-icon"><i class="fa fa-smile"></i></div>
+<div><h4 data-i18n="or.b1.h4">Sonrisa alineada</h4><p data-i18n="or.b1.p">Mejora la estética facial.</p></div>
+</div>
+<div class="benefit-item">
+<div class="benefit-icon"><i class="fa fa-tooth"></i></div>
+<div><h4 data-i18n="or.b2.h4">Mejor mordida</h4><p data-i18n="or.b2.p">Evita desgaste dental.</p></div>
+</div>
+<div class="benefit-item">
+<div class="benefit-icon"><i class="fa fa-heart"></i></div>
+<div><h4 data-i18n="or.b3.h4">Salud bucal</h4><p data-i18n="or.b3.p">Facilita la higiene.</p></div>
+</div>
+</div>
+</div>
+<div data-aos="fade-left">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Teeth_Braces_%281%29.jpg" class="specialty-img" alt="Ortodoncia">
+</div>
+</div>
+</section>
+
+<!-- TIPOS DE ORTODONCIA -->
+<section class="section bg-light">
+<div class="container">
+<div class="text-center" data-aos="fade-up">
+<span class="tag" data-i18n="or.tipos.tag">Tipos</span>
+<h2 data-i18n="or.tipos.h2">Tipos de ortodoncia</h2>
+<p class="lead" data-i18n="or.tipos.lead">Opciones adaptadas a cada paciente.</p>
+</div>
+<div class="orto-grid">
+  <div class="orto-list-side">
+    <div class="benefit-item active" data-image="https://images.unsplash.com/photo-1598256989502-7c5a8e12f61e?w=600&q=85">
+      <div class="benefit-icon">01</div>
+      <div><h3 data-i18n="or.t1.h3">Brackets metálicos</h3><p data-i18n="or.t1.p">Alta efectividad para todo tipo de casos y mordidas.</p></div>
+    </div>
+    <div class="benefit-item" data-image="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600&q=85">
+      <div class="benefit-icon">02</div>
+      <div><h3 data-i18n="or.t2.h3">Brackets estéticos</h3><p data-i18n="or.t2.p">Fabricados en cerámica o zafiro para pasar desapercibidos.</p></div>
+    </div>
+    <div class="benefit-item" data-image="https://images.unsplash.com/photo-1571772996211-2f02c9727629?w=600&q=85">
+      <div class="benefit-icon">03</div>
+      <div><h3 data-i18n="or.t3.h3">Alineadores invisibles</h3><p data-i18n="or.t3.p">La tecnología más cómoda: removibles y transparentes.</p></div>
+    </div>
+  </div>
+  <div class="orto-image-side">
+    <div class="orto-img-container">
+      <img id="dynamic-ortho-img" src="https://images.unsplash.com/photo-1598256989502-7c5a8e12f61e?w=600&q=85" alt="Ortodoncia">
+    </div>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- PROCESO CON IMÁGENES -->
+<section class="section">
+<div class="container">
+<div class="text-center" data-aos="fade-up">
+<span class="tag" data-i18n="or.proc.tag">Proceso</span>
+<h2 data-i18n="or.proc.h2">¿Cómo es el tratamiento?</h2>
+<p class="lead" data-i18n="or.proc.lead">Tres pasos hacia tu sonrisa perfecta.</p>
+</div>
+
+<div class="proc-grid" data-aos="fade-up" data-aos-delay="100">
+
+  <div class="proc-card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Dentist_Examining_Patient%E2%80%99s_Teeth_with_Dental_Mirror.jpg" alt="Evaluación ortodoncia" loading="lazy">
+    <div class="proc-overlay">
+      <div class="proc-overlay-num">01</div>
+      <div class="proc-overlay-label" data-i18n="or.s1.label">Etapa 01</div>
+      <div class="proc-overlay-line"></div>
+      <div class="proc-overlay-title" data-i18n="or.s1.title">Evaluación</div>
+      <div class="proc-overlay-desc" data-i18n="or.s1.desc">Diagnóstico personalizado con radiografías y fotos para entender tu mordida y diseñar el plan de tratamiento ideal.</div>
+    </div>
+    <div class="proc-bottom">
+      <div class="proc-bottom-num" data-i18n="or.s1.label">Etapa 01</div>
+      <div class="proc-bottom-title" data-i18n="or.s1.title">Evaluación</div>
+    </div>
+  </div>
+
+  <div class="proc-card">
+    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=500&q=85" alt="Planificación ortodoncia" loading="lazy">
+    <div class="proc-overlay">
+      <div class="proc-overlay-num">02</div>
+      <div class="proc-overlay-label" data-i18n="or.s2.label">Etapa 02</div>
+      <div class="proc-overlay-line"></div>
+      <div class="proc-overlay-title" data-i18n="or.s2.title">Planificación</div>
+      <div class="proc-overlay-desc" data-i18n="or.s2.desc">Diseñamos el tratamiento paso a paso, eligiendo el tipo de brackets o alineadores más adecuados para tu caso.</div>
+    </div>
+    <div class="proc-bottom">
+      <div class="proc-bottom-num" data-i18n="or.s2.label">Etapa 02</div>
+      <div class="proc-bottom-title" data-i18n="or.s2.title">Planificación</div>
+    </div>
+  </div>
+
+  <div class="proc-card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Invisalign_aligner.jpg" alt="Seguimiento ortodoncia" loading="lazy">
+    <div class="proc-overlay">
+      <div class="proc-overlay-num">03</div>
+      <div class="proc-overlay-label" data-i18n="or.s3.label">Etapa 03</div>
+      <div class="proc-overlay-line"></div>
+      <div class="proc-overlay-title" data-i18n="or.s3.title">Seguimiento</div>
+      <div class="proc-overlay-desc" data-i18n="or.s3.desc">Controles periódicos cada 4-6 semanas para ajustar el tratamiento y monitorizar el progreso de tu sonrisa.</div>
+    </div>
+    <div class="proc-bottom">
+      <div class="proc-bottom-num" data-i18n="or.s3.label">Etapa 03</div>
+      <div class="proc-bottom-title" data-i18n="or.s3.title">Seguimiento</div>
+    </div>
+  </div>
+
+</div>
+</div>
+</section>
+
+<section class="cta-wa">
+<div class="container cta-inner">
+<div data-aos="fade-right">
+<h2 data-i18n="or.cta.h2">Empieza tu cambio hoy</h2>
+<p data-i18n="or.cta.p">Una sonrisa alineada mejora tu confianza.</p>
+</div>
+<a href="https://wa.me/50663333035" class="btn-wa" data-aos="fade-left" data-i18n="cta.btn.agendar">Agendar cita</a>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<p>Clínica Dental Chagüites © 2026 — Hecho por <strong>SLEYGROWTH AI</strong> · <a href="../institucional/privacidad.html">Privacidad</a> · <a href="../institucional/terminos.html">Términos</a></p>
+</div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="../js/i18n.js"></script>
+<script src="../js/script.js"></script>
+<script>
+AOS.init({duration:1000, once:true});
+
+// Orto interactive image
+document.querySelectorAll('.orto-list-side .benefit-item').forEach(item => {
+  item.addEventListener('mouseenter', function() {
+    document.querySelectorAll('.orto-list-side .benefit-item').forEach(i => i.classList.remove('active'));
+    this.classList.add('active');
+    const img = document.getElementById('dynamic-ortho-img');
+    img.style.opacity = '0';
+    img.style.transform = 'scale(1.05)';
+    setTimeout(() => {
+      img.src = this.dataset.image;
+      img.style.opacity = '1';
+      img.style.transform = 'scale(1)';
+    }, 200);
+  });
+});
+</script>
+</body>
+</html>

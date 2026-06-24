@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prótesis Dentales en Heredia | Clínica Dental Chagüites</title>
+<meta name="description" content="Recupera tu sonrisa con prótesis dentales en Heredia. Soluciones cómodas, estéticas y funcionales.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond&family=DM+Sans&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="../css/styles.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+.proc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 48px;
+}
+.proc-card {
+  position: relative; border-radius: 16px; overflow: hidden; aspect-ratio: 3/4;
+  cursor: pointer; box-shadow: 0 4px 20px rgba(10,45,77,0.12);
+  transition: transform 0.4s cubic-bezier(0.4,0,0.2,1), box-shadow 0.4s ease;
+}
+.proc-card:hover { transform: translateY(-8px) scale(1.02); box-shadow: 0 20px 50px rgba(10,45,77,0.22); }
+.proc-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s cubic-bezier(0.4,0,0.2,1); }
+.proc-card:hover img { transform: scale(1.1); }
+.proc-bottom {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to top, rgba(10,45,77,0.85) 0%, transparent 100%);
+  padding: 28px 18px 18px; transition: opacity 0.35s ease;
+}
+.proc-bottom-num { font-size: 10px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,0.55); margin-bottom: 4px; }
+.proc-bottom-title { font-size: 15px; font-weight: 600; color: #fff; font-family: 'Cormorant Garamond', serif; }
+.proc-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(160deg, rgba(10,45,77,0.92) 0%, rgba(26,84,144,0.88) 100%);
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+  padding: 28px 22px; opacity: 0; transform: translateY(12px);
+  transition: opacity 0.38s cubic-bezier(0.4,0,0.2,1), transform 0.38s cubic-bezier(0.4,0,0.2,1);
+}
+.proc-card:hover .proc-overlay { opacity: 1; transform: translateY(0); }
+.proc-card:hover .proc-bottom { opacity: 0; }
+.proc-overlay-num { font-size: 42px; font-weight: 700; font-family: 'Cormorant Garamond', serif; color: rgba(111,195,234,0.35); line-height: 1; margin-bottom: 8px; }
+.proc-overlay-label { font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #6fc3ea; margin-bottom: 10px; }
+.proc-overlay-title { font-size: 22px; font-weight: 700; font-family: 'Cormorant Garamond', serif; color: #fff; margin-bottom: 10px; line-height: 1.2; }
+.proc-overlay-desc { font-size: 13px; color: rgba(255,255,255,0.75); line-height: 1.6; }
+.proc-overlay-line { width: 30px; height: 2px; background: #6fc3ea; border-radius: 2px; margin-bottom: 14px; }
+.proc-card::after {
+  content: ''; position: absolute; top: -50%; left: -60%; width: 40%; height: 200%;
+  background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.12) 50%, transparent 60%);
+  transform: skewX(-15deg); opacity: 0;
+}
+.proc-card:hover::after { animation: shine 0.7s ease forwards; }
+@keyframes shine { 0%{left:-60%;opacity:1} 100%{left:130%;opacity:0} }
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+<div class="container top-bar-inner">
+<div class="top-bar-contact">
+<a href="tel:+50640316440"><i class="fas fa-phone"></i> 4031-6440</a>
+<a href="mailto:info@clinicadentalchaguites.com"><i class="fas fa-envelope"></i> info@clinicadentalchaguites.com</a>
+</div>
+<div style="display:flex;align-items:center;">
+<span class="top-bar-hours"><i class="fas fa-clock"></i> Lun–Vie 9am–8pm · Sáb 9am–6pm</span>
+<div class="lang-switch">
+<button type="button" data-lang="es" class="active">ES</button>
+<button type="button" data-lang="en">EN</button>
+</div>
+</div>
+</div>
+</div>
+
+<nav class="navbar" id="navbar">
+<div class="container nav-wrapper">
+<a href="../index.html" class="logo-text">Clínica Dental <span>Chagüites</span></a>
+</div>
+</nav>
+
+<section class="page-hero">
+<div class="container page-hero-inner" data-aos="fade-up">
+<div class="breadcrumb">
+<a href="../index.html" data-i18n="breadcrumb.inicio">Inicio</a> > <span data-i18n="pr.crumb">Prótesis Dentales</span>
+</div>
+<h1 data-i18n="pr.h1">Prótesis Dentales</h1>
+<p class="lead" data-i18n="pr.lead">Recupera la funcionalidad y estética de tu sonrisa con soluciones personalizadas.</p>
+</div>
+</section>
+
+<section class="section">
+<div class="container specialty-intro">
+<div data-aos="fade-right">
+<h2 data-i18n="pr.que.h2">¿Qué son las prótesis dentales?</h2>
+<p data-i18n="pr.que.p1">Las prótesis dentales son dispositivos diseñados para reemplazar dientes perdidos, restaurando tanto la función masticatoria como la apariencia natural de la sonrisa.</p>
+<p data-i18n="pr.que.p2">En Clínica Dental Chagüites trabajamos con materiales modernos que garantizan comodidad, durabilidad y un acabado completamente natural.</p>
+<div class="benefits-list">
+<div class="benefit-item">
+<div class="benefit-icon"><i class="fa fa-smile"></i></div>
+<div><h4 data-i18n="pr.b1.h4">Mejora estética</h4><p data-i18n="pr.b1.p">Recupera la armonía de tu sonrisa.</p></div>
+</div>
+<div class="benefit-item">
+<div class="benefit-icon"><i class="fa fa-utensils"></i></div>
+<div><h4 data-i18n="pr.b2.h4">Mejor masticación</h4><p data-i18n="pr.b2.p">Permite comer con normalidad.</p></div>
+</div>
+<div class="benefit-item">
+<div class="benefit-icon"><i class="fa fa-comments"></i></div>
+<div><h4 data-i18n="pr.b3.h4">Mejor habla</h4><p data-i18n="pr.b3.p">Facilita la pronunciación correcta.</p></div>
+</div>
+</div>
+</div>
+<div data-aos="fade-left">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/db/Complete_lower_denture_with_Novaloc_abutments.jpg" class="specialty-img" alt="Prótesis dentales">
+</div>
+</div>
+</section>
+
+<!-- TIPOS -->
+<section class="section bg-light">
+<div class="container">
+<div class="text-center" data-aos="fade-up">
+<span class="tag" data-i18n="pr.tipos.tag">Tipos</span>
+<h2 data-i18n="pr.tipos.h2">Tipos de prótesis</h2>
+<p class="lead" data-i18n="pr.tipos.lead">Soluciones adaptadas a cada necesidad.</p>
+</div>
+<div class="services-grid" style="margin-top:48px;">
+<div class="service-card" data-aos="fade-up">
+<h3 data-i18n="pr.t1.h3">Prótesis removibles</h3>
+<p data-i18n="pr.t1.p">Fáciles de retirar y limpiar.</p>
+</div>
+<div class="service-card" data-aos="fade-up" data-aos-delay="100">
+<h3 data-i18n="pr.t2.h3">Prótesis fijas</h3>
+<p data-i18n="pr.t2.p">Mayor estabilidad y comodidad.</p>
+</div>
+<div class="service-card" data-aos="fade-up" data-aos-delay="200">
+<h3 data-i18n="pr.t3.h3">Sobre implantes</h3>
+<p data-i18n="pr.t3.p">Máxima firmeza y naturalidad.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PROCESO CON IMÁGENES -->
+<section class="section">
+<div class="container">
+<div class="text-center" data-aos="fade-up">
+<span class="tag" data-i18n="pr.proc.tag">Proceso</span>
+<h2 data-i18n="pr.proc.h2">¿Cómo es el tratamiento?</h2>
+<p class="lead" data-i18n="pr.proc.lead">Tres pasos para recuperar tu sonrisa.</p>
+</div>
+
+<div class="proc-grid" data-aos="fade-up" data-aos-delay="100">
+
+  <div class="proc-card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Dentist_Examining_Patient%E2%80%99s_Teeth_with_Dental_Mirror.jpg" alt="Evaluación inicial" loading="lazy">
+    <div class="proc-overlay">
+      <div class="proc-overlay-num">01</div>
+      <div class="proc-overlay-label" data-i18n="pr.s1.label">Etapa 01</div>
+      <div class="proc-overlay-line"></div>
+      <div class="proc-overlay-title" data-i18n="pr.s1.title">Evaluación</div>
+      <div class="proc-overlay-desc" data-i18n="pr.s1.desc">Analizamos tu caso clínico, el estado de los dientes restantes y la estructura ósea para elegir la mejor solución.</div>
+    </div>
+    <div class="proc-bottom">
+      <div class="proc-bottom-num" data-i18n="pr.s1.label">Etapa 01</div>
+      <div class="proc-bottom-title" data-i18n="pr.s1.title">Evaluación</div>
+    </div>
+  </div>
+
+  <div class="proc-card">
+    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=500&q=85" alt="Diseño de prótesis" loading="lazy">
+    <div class="proc-overlay">
+      <div class="proc-overlay-num">02</div>
+      <div class="proc-overlay-label" data-i18n="pr.s2.label">Etapa 02</div>
+      <div class="proc-overlay-line"></div>
+      <div class="proc-overlay-title" data-i18n="pr.s2.title">Diseño</div>
+      <div class="proc-overlay-desc" data-i18n="pr.s2.desc">Se planifica y fabrica la prótesis ideal a medida, eligiendo materiales que imiten el color y forma naturales.</div>
+    </div>
+    <div class="proc-bottom">
+      <div class="proc-bottom-num" data-i18n="pr.s2.label">Etapa 02</div>
+      <div class="proc-bottom-title" data-i18n="pr.s2.title">Diseño</div>
+    </div>
+  </div>
+
+  <div class="proc-card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Implant_supported_overdenture.jpg" alt="Colocación de prótesis" loading="lazy">
+    <div class="proc-overlay">
+      <div class="proc-overlay-num">03</div>
+      <div class="proc-overlay-label" data-i18n="pr.s3.label">Etapa 03</div>
+      <div class="proc-overlay-line"></div>
+      <div class="proc-overlay-title" data-i18n="pr.s3.title">Colocación</div>
+      <div class="proc-overlay-desc" data-i18n="pr.s3.desc">Se adapta perfectamente a tu boca con ajustes precisos para garantizar comodidad y funcionalidad desde el primer día.</div>
+    </div>
+    <div class="proc-bottom">
+      <div class="proc-bottom-num" data-i18n="pr.s3.label">Etapa 03</div>
+      <div class="proc-bottom-title" data-i18n="pr.s3.title">Colocación</div>
+    </div>
+  </div>
+
+</div>
+</div>
+</section>
+
+<section class="cta-wa">
+<div class="container cta-inner">
+<div data-aos="fade-right">
+<h2 data-i18n="pr.cta.h2">Recupera tu sonrisa completa</h2>
+<p data-i18n="pr.cta.p">No dejes que la falta de dientes afecte tu vida.</p>
+</div>
+<a href="https://wa.me/50663333035" class="btn-wa" data-aos="fade-left" data-i18n="cta.btn.agendar">Agendar cita</a>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<div class="footer-bottom"><p>Clínica Dental Chagüites © 2026 — Hecho por <strong>SLEYGROWTH AI</strong> · <a href="../institucional/privacidad.html">Privacidad</a> · <a href="../institucional/terminos.html">Términos</a></p></div>
+</div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({duration:1000,once:true});</script>
+<script src="../js/i18n.js"></script>
+<script src="../js/script.js"></script>
+</body>
+</html>

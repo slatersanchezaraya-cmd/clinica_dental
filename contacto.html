@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Clínica Dental Chagüites</title>
+    <meta name="description" content="Contáctanos para agendar tu cita en Clínica Dental Chagüites, Heredia. WhatsApp, teléfono, correo y formulario disponibles.">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Contact-specific styles */
+        .contact-section { padding: 96px 0; }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 60px; align-items: start; }
+        .form-field { margin-bottom: 18px; }
+        .form-field label { display: block; font-size: 0.84rem; font-weight: 600; color: var(--navy); margin-bottom: 7px; }
+        .form-field input, .form-field select, .form-field textarea {
+            width: 100%; padding: 13px 18px; border-radius: var(--radius-sm);
+            border: 1.5px solid var(--border); background: var(--white);
+            font-family: 'DM Sans', sans-serif; font-size: 0.93rem; color: var(--text-dark);
+            transition: var(--transition); outline: none;
+        }
+        .form-field input:focus, .form-field select:focus, .form-field textarea:focus {
+            border-color: var(--sky); box-shadow: 0 0 0 4px rgba(58,159,213,0.1);
+        }
+        .form-field textarea { resize: vertical; min-height: 130px; }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .form-success { display:none; text-align:center; padding: 40px; background: var(--sky-pale); border-radius: var(--radius); border: 2px solid rgba(58,159,213,0.2); }
+        .form-success i { font-size: 3rem; color: var(--sky); margin-bottom: 16px; display: block; }
+        @media(max-width:768px){ .contact-grid{grid-template-columns:1fr;} .form-row{grid-template-columns:1fr;} }
+    </style>
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="container top-bar-inner">
+        <div class="top-bar-contact">
+            <a href="tel:+50640316440"><i class="fas fa-phone"></i> 4031-6440</a>
+            <a href="mailto:info@clinicadentalchaguites.com"><i class="fas fa-envelope"></i> info@clinicadentalchaguites.com</a>
+        </div>
+        <div style="display:flex;align-items:center;">
+            <span class="top-bar-hours"><i class="fas fa-clock"></i> Lun–Vie 9am–8pm · Sáb 9am–6pm</span>
+            <div class="lang-switch">
+                <button type="button" data-lang="es" class="active">ES</button>
+                <button type="button" data-lang="en">EN</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<nav class="navbar" id="navbar">
+    <div class="container nav-wrapper">
+        <a href="index.html" class="logo-text">Clínica Dental <span>Chagüites</span></a>
+        <button class="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+        <ul class="nav-links">
+            <li><a href="index.html" data-i18n="nav.inicio">Inicio</a></li>
+            <li><a href="institucional/profesionales.html" data-i18n="nav.nosotros">Nosotros</a></li>
+            <li class="has-dropdown"><a href="#" data-i18n="nav.especialidades">Especialidades</a>
+                <ul class="dropdown-menu">
+                    <li><a href="especialidades/cirugia-maxilofacial.html" data-i18n="nav.d.cirugia">Cirugía Maxilofacial</a></li>
+                    <li><a href="especialidades/desordenes-temporomandibulares.html" data-i18n="nav.d.tmd">Desórdenes Temporomandibulares</a></li>
+                    <li><a href="especialidades/endodoncia.html" data-i18n="nav.d.endo">Endodoncia</a></li>
+                    <li><a href="especialidades/odontopediatria.html" data-i18n="nav.d.pedo">Odontopediatría</a></li>
+                    <li><a href="especialidades/ortodoncia.html" data-i18n="nav.d.orto">Ortodoncia</a></li>
+                    <li><a href="especialidades/periodoncia-implantes.html" data-i18n="nav.d.perio">Periodoncia e Implantología</a></li>
+                    <li><a href="especialidades/prostodoncia.html" data-i18n="nav.d.prosto">Prostodoncia</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown"><a href="#" data-i18n="nav.tratamientos">Tratamientos</a>
+                <ul class="dropdown-menu">
+                    <li><a href="tratamientos/blanqueamiento-dental.html" data-i18n="nav.d.blanqueamiento">Blanqueamiento Dental</a></li>
+                    <li><a href="tratamientos/cordales.html" data-i18n="nav.d.cordales">Extracción de Cordales</a></li>
+                    <li><a href="tratamientos/coronas-dentales.html" data-i18n="nav.d.coronas">Coronas Dentales</a></li>
+                    <li><a href="tratamientos/extracciones-dentales.html" data-i18n="nav.d.extracciones">Extracciones Dentales</a></li>
+                    <li><a href="tratamientos/limpieza-dental.html" data-i18n="nav.d.limpieza">Limpieza Dental</a></li>
+                    <li><a href="tratamientos/protesis-dentales.html" data-i18n="nav.d.protesis">Prótesis Dentales</a></li>
+                </ul>
+            </li>
+            <li><a href="institucional/preguntas-frecuentes.html" data-i18n="nav.faq">FAQ</a></li>
+            <li><a href="contacto.html" class="btn-nav" data-i18n="nav.agendar">Agendar Cita</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section class="page-hero" style="padding:140px 0 70px;">
+    <div class="container page-hero-inner">
+        <div class="breadcrumb"><a href="index.html" data-i18n="breadcrumb.inicio">Inicio</a> <i class="fa-solid fa-chevron-right"></i> <span data-i18n="ct.crumb">Contacto</span></div>
+        <h1 data-i18n="ct.h1">Agenda tu Cita</h1>
+        <p class="lead" data-i18n="ct.lead">Estamos listos para atenderte. Escríbenos por WhatsApp o completa el formulario y te contactamos a la brevedad.</p>
+    </div>
+</section>
+
+<!-- Quick contact cards -->
+<section class="section-sm bg-light">
+    <div class="container">
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;" data-aos="fade-up">
+            <a href="https://wa.me/50663333035" class="info-card" style="text-decoration:none;border-color:rgba(37,211,102,0.25);">
+                <div class="info-icon" style="background:#e8faf0;color:#25D366;"><i class="fab fa-whatsapp"></i></div>
+                <div class="info-body">
+                    <h4 data-i18n="ct.card.whatsapp.title">WhatsApp</h4>
+                    <p data-i18n="ct.card.whatsapp.p">6333-3035 — Respuesta inmediata</p>
+                </div>
+            </a>
+            <a href="tel:+50640316440" class="info-card" style="text-decoration:none;">
+                <div class="info-icon"><i class="fas fa-phone"></i></div>
+                <div class="info-body">
+                    <h4 data-i18n="ct.card.call.title">Llamar</h4>
+                    <p data-i18n="ct.card.call.p">4031-6440 — Lun–Sáb 9am–8pm</p>
+                </div>
+            </a>
+            <a href="mailto:info@clinicadentalchaguites.com" class="info-card" style="text-decoration:none;">
+                <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                <div class="info-body">
+                    <h4 data-i18n="ct.card.email.title">Correo</h4>
+                    <p>info@clinicadentalchaguites.com</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Form + Info -->
+<section class="contact-section">
+    <div class="container contact-grid">
+
+        <!-- Formulario -->
+        <div data-aos="fade-right">
+            <span class="tag" data-i18n="ct.form.tag">Formulario</span>
+            <h2 data-i18n="ct.form.h2">Solicitar Cita</h2>
+            <p style="margin-bottom:28px;" data-i18n="ct.form.lead">Completa el formulario y te contactaremos a la brevedad para confirmar tu cita.</p>
+
+            <form id="contactForm" onsubmit="handleSubmit(event)">
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="nombre">Nombre completo *</label>
+                        <input type="text" id="nombre" placeholder="Ej: María García" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="telefono">Teléfono / WhatsApp *</label>
+                        <input type="tel" id="telefono" placeholder="8888-1234" required>
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" placeholder="tu@correo.com">
+                </div>
+                <div class="form-field">
+                    <label for="servicio">Servicio de interés *</label>
+                    <select id="servicio" required>
+                        <option value="" disabled selected>Selecciona un servicio...</option>
+                        <optgroup label="Especialidades">
+                            <option>Ortodoncia</option>
+                            <option>Periodoncia e Implantología</option>
+                            <option>Endodoncia</option>
+                            <option>Odontopediatría</option>
+                            <option>Cirugía Maxilofacial</option>
+                            <option>Prostodoncia</option>
+                            <option>Desórdenes Temporomandibulares</option>
+                        </optgroup>
+                        <optgroup label="Tratamientos">
+                            <option>Blanqueamiento Dental</option>
+                            <option>Limpieza Dental</option>
+                            <option>Coronas Dentales</option>
+                            <option>Extracciones / Cordales</option>
+                            <option>Prótesis Dentales</option>
+                        </optgroup>
+                        <option>Consulta General</option>
+                        <option>Otro</option>
+                    </select>
+                </div>
+                <div class="form-field">
+                    <label for="mensaje">Mensaje o descripción del caso</label>
+                    <textarea id="mensaje" placeholder="Cuéntanos brevemente cómo podemos ayudarte..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">
+                    Enviar Solicitud <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+
+            <div class="form-success" id="formSuccess">
+                <i class="fa-solid fa-circle-check"></i>
+                <h3 style="color:var(--navy);">¡Solicitud enviada!</h3>
+                <p>Te contactaremos en breve para confirmar tu cita. También puedes escribirnos directamente por WhatsApp.</p>
+                <a href="https://wa.me/50663333035" class="btn-primary" style="margin-top:16px;display:inline-flex;">
+                    <i class="fab fa-whatsapp"></i> Ir a WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <!-- Info + Mapa -->
+        <div data-aos="fade-left">
+            <span class="tag" data-i18n="ct.map.tag">Ubicación</span>
+            <h2 data-i18n="ct.map.h2">Cómo Llegarnos</h2>
+            <div class="map-wrap" style="height:300px;margin-bottom:24px;">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3928.7!2d-84.1175!3d9.9984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zCcKwNTknNTQuMiJOIDg0wrAwNyc0My4wIlc!5e0!3m2!1ses!2scr!4v1" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <div class="info-card">
+                <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="info-body">
+                    <h4 data-i18n="ct.dir.title">Dirección</h4>
+                    <p>Plaza Palacio, Avenida 3 y Calle 12,<br>local esquinero, Heredia, Costa Rica</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <div class="info-icon"><i class="fas fa-clock"></i></div>
+                <div class="info-body">
+                    <h4 data-i18n="ct.hours.title">Horario</h4>
+                    <p data-i18n="ct.hours.p">Lunes – Viernes: 9:00am – 8:00pm<br>Sábado: 9:00am – 6:00pm</p>
+                </div>
+            </div>
+            <div style="display:flex;gap:12px;margin-top:20px;">
+                <a href="https://waze.com/ul?q=Clinica+Dental+Chaguites+Heredia" target="_blank" class="btn-outline-dark" style="flex:1;justify-content:center;">
+                    <i class="fa-brands fa-waze"></i> Waze
+                </a>
+                <a href="https://maps.google.com/?q=Clinica+Dental+Chaguites+Heredia" target="_blank" class="btn-outline-dark" style="flex:1;justify-content:center;">
+                    <i class="fas fa-map"></i> Google Maps
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-brand-logo">Clínica Dental <span>Chagüites</span></div>
+                <p class="footer-about" data-i18n="footer.about">Clínica dental especializada en Heredia, Costa Rica. Más de 12 años cuidando sonrisas.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/50663333035"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col"><h4 data-i18n="footer.especialidades">Especialidades</h4><ul class="footer-links">
+                <li><a href="especialidades/ortodoncia.html">Ortodoncia</a></li>
+                <li><a href="especialidades/periodoncia-implantes.html">Implantología</a></li>
+                <li><a href="especialidades/endodoncia.html">Endodoncia</a></li>
+                <li><a href="especialidades/odontopediatria.html">Odontopediatría</a></li>
+            </ul></div>
+            <div class="footer-col"><h4 data-i18n="footer.tratamientos">Tratamientos</h4><ul class="footer-links">
+                <li><a href="tratamientos/blanqueamiento-dental.html">Blanqueamiento</a></li>
+                <li><a href="tratamientos/coronas-dentales.html">Coronas</a></li>
+                <li><a href="tratamientos/limpieza-dental.html">Limpieza</a></li>
+                <li><a href="tratamientos/protesis-dentales.html">Prótesis</a></li>
+            </ul></div>
+            <div class="footer-col"><h4 data-i18n="footer.contacto">Contacto</h4><div class="footer-contact-list">
+                <div class="footer-contact-item" data-i18n="footer.address"><i class="fas fa-map-marker-alt"></i><span>Plaza Palacio, Av 3 y Calle 12, Heredia</span></div>
+                <div class="footer-contact-item" data-i18n="footer.phone"><i class="fas fa-phone"></i><span>6333-3035 / 4031-6440</span></div>
+                <div class="footer-contact-item" data-i18n="footer.schedule"><i class="fas fa-clock"></i><span>Lun–Vie: 9am–8pm · Sáb: 9am–6pm</span></div>
+            </div></div>
+        </div>
+        <div class="footer-bottom">
+            <p>Hecho por <strong>SLEYGROWTH AI</strong> — Clínica Dental Chagüites © 2026 · <a href="institucional/privacidad.html" data-i18n="footer.privacidad">Privacidad</a> · <a href="institucional/terminos.html" data-i18n="footer.terminos">Términos de Servicio</a></p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/script.js"></script>
+<script>
+function handleSubmit(e) {
+    e.preventDefault();
+    const nombre = document.getElementById('nombre').value;
+    const telefono = document.getElementById('telefono').value;
+    const servicio = document.getElementById('servicio').value;
+    const mensaje = document.getElementById('mensaje').value;
+    // Send to WhatsApp
+    const text = encodeURIComponent(`Hola! Me llamo ${nombre}. Quisiera agendar una cita para: *${servicio}*. Mi teléfono es: ${telefono}. ${mensaje ? 'Mensaje: ' + mensaje : ''}`);
+    window.open(`https://wa.me/50663333035?text=${text}`, '_blank');
+    document.getElementById('contactForm').style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+}
+</script>
+</body>
+</html>
