@@ -1,0 +1,20 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/especialidades/:p*",
+      "destination": "/servicios",
+      "permanent": false
+    },
+    {
+      "source": "/tratamientos/:p*",
+      "destination": "/servicios",
+      "permanent": false
+    },
+    {
+      "source": "/institucional/:p*",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
+}
