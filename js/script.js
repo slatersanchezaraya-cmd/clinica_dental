@@ -62,3 +62,25 @@ $$('[data-consulta]').forEach(a => a.addEventListener('click', e => { e.preventD
 
 if (window.AOS) AOS.init({ duration: 800, once: true, offset: 40, easing: 'ease-out-cubic' });
 else $$('[data-aos]').forEach(el => el.removeAttribute('data-aos'));
+
+// Partes propias de cada apartado: selectores, deslizadores y listas para marcar.
+$$('[data-grupo]').forEach(g => {
+  const ver = i => {
+    $$('[data-ver]', g).forEach(b => b.setAttribute('aria-pressed', b.dataset.ver === i));
+    $$('[data-panel]', g).forEach(p => { p.hidden = p.dataset.panel !== i; });
+    $$('[data-parte]', g).forEach(p => p.classList.toggle('on', p.dataset.parte === i));
+  };
+  $$('[data-ver], [data-parte]', g).forEach(el => el.addEventListener('click', () => ver(el.dataset.ver ?? el.dataset.parte)));
+  if ($('[data-ver]', g)) ver('0');
+  $('[data-var]', g)?.addEventListener('input', e => g.style.setProperty('--v', e.target.value / 100));
+});
+$$('[data-lista]').forEach(l => l.addEventListener('change', () => {
+  const n = $$('input:checked', l).length, t = $$('input', l).length;
+  $('[data-salida]', l).textContent = (n === 0 ? l.dataset.cero : n === t ? l.dataset.todo : l.dataset.algo).replace('{n}', n).replace('{t}', t);
+}));
+
+// Menú: cerrar al tocar fuera y dejar abierta la sección en la que está la persona.
+document.addEventListener('click', e => { if (!e.target.closest('.has-dropdown')) $$('.has-dropdown.open').forEach(x => x.classList.remove('open')); });
+$$('.has-dropdown').forEach(li => {
+  if ($$('.dropdown-menu a', li).some(a => a.pathname === location.pathname) && matchMedia('(max-width: 768px)').matches) li.classList.add('open');
+});
